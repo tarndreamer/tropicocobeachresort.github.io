@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tropicoco Beach Resort</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Arial", sans-serif;
+      background-color: #f0f8ff;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: url('https://picsum.photos/1600/500?beach') no-repeat center center/cover;
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+    }
+    nav {
+      background: #009688;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .lang-switch {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+    }
+    .lang-switch button {
+      background: #fff;
+      border: none;
+      padding: 5px 10px;
+      margin-left: 5px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .rooms {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .room {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .room img {
+      width: 100%;
+      display: block;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #009688;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="lang-switch">
+      <button onclick="setLang('th')">ไทย</button>
+      <button onclick="setLang('en')">EN</button>
+    </div>
+    <h1 data-th="Tropicoco Beach Resort" data-en="Tropicoco Beach Resort">
+      Tropicoco Beach Resort
+    </h1>
+    <p data-th="สัมผัสบรรยากาศริมทะเลบนเกาะพะงัน 🌴" 
+       data-en="Experience the tropical vibes on Koh Phangan 🌴">
+       สัมผัสบรรยากาศริมทะเลบนเกาะพะงัน 🌴
+    </p>
+  </header>
+
+  <nav>
+    <a href="#about" data-th="เกี่ยวกับเรา" data-en="About Us">เกี่ยวกับเรา</a>
+    <a href="#rooms" data-th="ห้องพัก" data-en="Rooms">ห้องพัก</a>
+    <a href="#contact" data-th="ติดต่อเรา" data-en="Contact">ติดต่อเรา</a>
+  </nav>
+
+  <section id="about">
+    <h2 data-th="เกี่ยวกับรีสอร์ท" data-en="About the Resort">เกี่ยวกับรีสอร์ท</h2>
+    <p data-th="Tropicoco Beach Resort ตั้งอยู่บนหาดยาว เกาะพะงัน รายล้อมด้วยธรรมชาติและท้องทะเลอันสวยงาม เหมาะสำหรับการพักผ่อนกับครอบครัวหรือคู่รัก"
+       data-en="Tropicoco Beach Resort is located on Haad Yao, Koh Phangan. Surrounded by nature and a stunning beach, it is perfect for family vacations or romantic getaways.">
+       Tropicoco Beach Resort ตั้งอยู่บนหาดยาว เกาะพะงัน รายล้อมด้วยธรรมชาติและท้องทะเลอันสวยงาม เหมาะสำหรับการพักผ่อนกับครอบครัวหรือคู่รัก
+    </p>
+  </section>
+
+  <section id="rooms">
+    <h2 data-th="ห้องพักของเรา" data-en="Our Rooms">ห้องพักของเรา</h2>
+    <div class="rooms">
+      <div class="room">
+        <img src="https://picsum.photos/400/250?room1" alt="Standard Room">
+        <h3 data-th="ห้อง Standard" data-en="Standard Room">ห้อง Standard</h3>
+        <p data-th="เริ่มต้นที่ 2,400 บาท/คืน" data-en="From 2,400 THB/night">เริ่มต้นที่ 2,400 บาท/คืน</p>
+      </div>
+      <div class="room">
+        <img src="https://picsum.photos/400/250?room2" alt="Standard Bungalow">
+        <h3 data-th="Standard Bungalow" data-en="Standard Bungalow">Standard Bungalow</h3>
+        <p data-th="เริ่มต้นที่ 2,600 บาท/คืน" data-en="From 2,600 THB/night">เริ่มต้นที่ 2,600 บาท/คืน</p>
+      </div>
+      <div class="room">
+        <img src="https://picsum.photos/400/250?room3" alt="Superior Bungalow">
+        <h3 data-th="Superior Bungalow" data-en="Superior Bungalow">Superior Bungalow</h3>
+        <p data-th="เริ่มต้นที่ 2,900 บาท/คืน" data-en="From 2,900 THB/night">เริ่มต้นที่ 2,900 บาท/คืน</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 data-th="ติดต่อเรา" data-en="Contact Us">ติดต่อเรา</h2>
+    <p data-th="Email: tropicocobeachresort@gmail.com" data-en="Email: tropicocobeachresort@gmail.com">
+      Email: tropicocobeachresort@gmail.com
+    </p>
+    <p data-th="ที่อยู่: 53/3 Moo 8 Haad Yao, Koh Phangan, Surat Thani" 
+       data-en="Address: 53/3 Moo 8 Haad Yao, Koh Phangan, Surat Thani">
+       ที่อยู่: 53/3 Moo 8 Haad Yao, Koh Phangan, Surat Thani
+    </p>
+  </section>
+
+  <footer>
+    <p data-th="© 2025 Tropicoco Beach Resort" data-en="© 2025 Tropicoco Beach Resort">© 2025 Tropicoco Beach Resort</p>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll("[data-th]").forEach(el => {
+        el.textContent = el.getAttribute(`data-${lang}`);
+      });
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
